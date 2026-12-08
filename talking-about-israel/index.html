@@ -148,6 +148,13 @@ footer a{color:var(--ink-3)}
 .session-photo{width:100%;max-height:300px;object-fit:cover;object-position:center 25%;border-radius:16px;display:block;margin-top:28px}
 @media (max-width:820px){.strands{grid-template-columns:1fr}.hero h1{font-size:30px}}
 @media (max-width:600px){.intro{font-size:16.5px}.leave p{font-size:16px}}
+
+.qs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-width:820px}
+.qs li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brick);border-radius:14px;padding:14px 18px;font-family:'Space Grotesk',sans-serif;font-size:17.5px;font-weight:600;line-height:1.35;color:var(--ink)}
+.clarify{margin-top:26px;max-width:820px;background:var(--blush);border:1px solid #E2C2B3;border-radius:16px;padding:22px 24px}
+.clarify h3{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--brick);margin-bottom:10px}
+.clarify p{margin:0;font-size:17px;line-height:1.65;color:var(--ink-2)}
+@media (max-width:600px){.qs li{font-size:16px}.clarify p{font-size:16px}}
 </style>
 </head>
 <body>
@@ -162,6 +169,7 @@ footer a{color:var(--ink-3)}
 <header class="hero">
   <div class="wrap">
     <nav class="hero-nav" aria-label="Page sections">
+      <a href="#questions">Questions</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -171,7 +179,24 @@ footer a{color:var(--ink-3)}
   </div>
 </header>
 
-<section id="about" style="padding-top:44px">
+<section id="questions" style="padding-top:44px">
+  <div class="wrap">
+    <h2 class="colhead">Questions this session addresses</h2>
+    <ul class="qs">
+      <li>What is actually happening in Israel, and how is that different from the argument about Israel back home?</li>
+      <li>What about Israel is genuinely complex, and what is actually clear?</li>
+      <li>Why is Israel sacred to some people, sensitive for others, and controversial for many more?</li>
+      <li>Where does legitimate criticism of Israel end and delegitimization begin?</li>
+      <li>How do I talk about Israel with people who see it differently and keep the conversation open?</li>
+    </ul>
+    <div class="clarify">
+      <h3>Israel and the Israel conversation</h3>
+      <p>Two different things get called &ldquo;Israel.&rdquo; One is a real country, with its own society, politics and security challenges. The other is the place Israel holds in American Jewish life and in the wider American conversation, where it has become a symbol in debates about identity, politics and justice. This session separates the two. The group learns to speak about the Israel they saw and to understand the conversation they are returning to.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sand">
   <div class="wrap">
     <h2 class="colhead">About Benji</h2>
     <div class="bio-row">
@@ -186,7 +211,7 @@ footer a{color:var(--ink-3)}
 </section>
 
 
-<section id="contact" class="sand contact">
+<section id="contact" class="contact">
   <div class="wrap">
     <div class="name">Dr. Benji Davis<span>Tell me your group and what you want them to leave with, and we will shape it together.</span></div>
     <div class="links">
